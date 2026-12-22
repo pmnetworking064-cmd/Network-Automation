@@ -1,0 +1,3 @@
+show ip int br
+show ip arp
+show ip pro
